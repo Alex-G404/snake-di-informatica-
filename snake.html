@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- //MODIFICA: immagine CN tower sul lago inserita + cambiamento nome del sito -->
+  <title>Alex's Snake Game</title>
+  <link rel="icon" href="PHOTO-2026-09-25-09-33-13.jpg">
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  
+  <!-- //MODIFICA: immagine CTV inserita a sinistra-->
+  <div id="bg-left">
+    <img src="IMG_3352.jpg" alt="Edificio CTV a sinistra">
+  </div>
+
+  <div id="game-container">
+    <!-- //MODIFICA: input per chiedere il nome del player prima di giocare -->
+    <div id="player-box">
+      <label for="playerName">Nome giocatore:</label>
+      <input type="text" id="playerName" placeholder="Inserisci il tuo nome" maxlength="15">
+    </div>
+
+    <canvas id="game-canvas"></canvas>
+    <button id="playButton">PLAY NOW</button> 
+
+    <!-- //MODIFICA: tabella per i punteggi più alti (max 5) -->
+    <div id="leaderboard-box">
+      <h3>Top 5 Punteggi</h3>
+      <table id="scoreTable">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Giocatore</th>
+            <th>Punteggio</th>
+          </tr>
+        </thead>
+        <tbody id="scoreTableBody">
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- //MODIFICA: immagine del pappagallo inserita a destra -->
+  <div id="bg-right">
+    <img src="IMG_3424.jpg" alt="Pappagallo a destra">
+  </div>
+
+  <script src="script.js" defer></script> 
+</body>
+</html>
