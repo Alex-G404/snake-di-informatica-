@@ -1,16 +1,15 @@
-/* Stile generale */
 body {
   font-family: Arial, sans-serif;
   margin: 0;
   padding: 0;
-  display: flex; /* flex container */
-  justify-content: space-between; /* //MODIFICA: affianca immagine sinistra, gioco e immagine destra */
+  display: flex;
+  justify-content: space-between; /*MODIFICA: affianca immagine sinistra, gioco e immagine destra*/
   align-items: stretch;
-  min-height: 100vh; /* si espande su tutto il viewport in verticale */
-  background-color: #3f6ca4; /* sfondo della pagina */
+  min-height: 100vh;
+  background-color: #3f6ca4;
 }
 
-/* //MODIFICA: stile contenitore e immagine a sinistra (CTV) */
+/*MODIFICA: stile contenitore e immagine a sinistra (CTV)*/
 #bg-left,
 #bg-right {
   flex: 1;
@@ -26,10 +25,9 @@ body {
   display: block;
 }
 
-/* Contenitore del gioco */
 #game-container {
-  display: flex; /* flex container */
-  flex-direction: column; /* direzione elementi in verticale */
+  display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   padding: 20px;
@@ -37,7 +35,7 @@ body {
   z-index: 1;
 }
 
-/* //MODIFICA: stile campo nome giocatore */
+/*MODIFICA: stile campo nome giocatore*/
 #player-box {
   margin-bottom: 12px;
   color: #fff;
@@ -51,15 +49,13 @@ body {
   border-radius: 4px;
 }
 
-/* Canvas del gioco */
 #game-canvas {
   background-color: #134684;
-  display: block; /* per evitare che il canvas venga trattato come elemento inline */
+  display: block;
   margin-bottom: 20px;
   border: 2px solid #fff;
 }
 
-/* Pulsante di avvio */
 #playButton {
   background-color: #0f0;
   color: #000;
@@ -67,15 +63,15 @@ body {
   font-weight: bold;
   border: none;
   padding: 10px 20px;
-  cursor: pointer; /* cambia il cursore quando si passa sopra il pulsante */
-  transition: 1s ease; /* effetto di transizione di 1 secondo */
+  cursor: pointer;
+  transition: 1s ease;
 }
 
 #playButton:hover {
   background-color: #0c0;
 }
 
-/* //MODIFICA: stile tabella punteggi */
+ /*MODIFICA: stile tabella punteggi*/
 #leaderboard-box {
   margin-top: 20px;
   color: #fff;
